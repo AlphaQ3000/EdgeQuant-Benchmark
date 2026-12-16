@@ -1,0 +1,44 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+
+# Datasets and intermediate features
+data/
+*.zip
+*.npy
+*.npz
+
+# Model weights and exported artifacts
+models/
+*.keras
+*.h5
+*.tflite
+
+# Raw benchmark outputs
+reports/benchmark/*_raw.csv
+reports/benchmark/*_trial_*.json
+reports/evaluation/comparative_predictions.csv
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Logs and recordings
+*.log
+*.mp4
+*.mov

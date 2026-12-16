@@ -1,0 +1,5 @@
+metric,defective,corrected
+validation_accuracy_pct,52.94117647058824,81.99935711989714
+accuracy_loss_pp,30.05464480874317,0.996464159434268
+mean_input_clipping_pct,55.80164930555555,0.0
+input_reconstruction_mae,0.3043662010985375,0.003921538187832551
